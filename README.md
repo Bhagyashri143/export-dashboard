@@ -1,4 +1,4 @@
- # Horticulture Export Operations Command Center
+ # Horticulture Export Analytics Dashboard
 
 ### AI-Assisted Business Intelligence & Supply Chain Analytics Project
 
