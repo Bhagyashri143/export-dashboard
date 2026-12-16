@@ -1,12 +1,12 @@
- # Horticulture Export Analytics Dashboard
+ # Horticulture Export Analytics Dashboard  
 
 ### AI-Assisted Business Intelligence & Supply Chain Analytics Project
 
-**Author:** Bhagyashri Satish Pawar
-
+**Author:** Bhagyashri Satish Pawar 
+**Live dashboard:** https://bhagyashri-pawar0029.github.io/export-dashboard/
 ## Project Overview
 
-The Horticulture Export Operations Command Center is an analytics project designed to monitor horticulture export operations, identify shipment delays, analyse product wastage and evaluate export profitability.
+The Horticulture Export Analytics Dashboard is an analytics project designed to monitor horticulture export operations, identify shipment delays, analyse product wastage and evaluate export profitability.
 
 The project combines agribusiness domain knowledge with Business Intelligence and AI-assisted analytical workflows.
 
